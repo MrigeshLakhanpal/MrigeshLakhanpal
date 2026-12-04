@@ -14,4 +14,4 @@ within their limits.
 - Generalising the result to other architectures, towards a shared protocol and
   open-source tooling for measuring connectivity and predicting merge failure.
 
-**Links:** mrigeshlakhanpal4@gmail.com · [ORCID](https://orcid.org/0009-0007-9539-9091) · 
+**Links:** mrigeshlakhanpal4@gmail.com · [ORCID](https://orcid.org/0009-0007-9539-9091) · [Homepage](https://mrigeshlakhanpal.github.io)
